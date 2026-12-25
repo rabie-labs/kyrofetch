@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KyroFetch Browser Extension — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b1022;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.7;
+    }
+    .card {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #11182f;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    h1 { color: #f8fafc; margin-top: 0; font-size: 26px; }
+    h2 { color: #38bdf8; margin-top: 28px; font-size: 18px; }
+    p, li { color: #cbd5e1; font-size: 15px; }
+    code { background: #1e293b; padding: 2px 6px; border-radius: 5px; color: #67e8f9; }
+    .meta { color: #94a3b8; font-size: 13px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>KyroFetch Browser Companion — Privacy Policy</h1>
+    <div class="meta">Effective Date: December 2026 · Version 1.3.8</div>
+
+    <p>
+      <strong>KyroFetch</strong> respects your privacy. The KyroFetch Browser Extension operates
+      strictly as a local companion to the KyroFetch desktop application installed on your own Windows PC.
+    </p>
+
+    <h2>1. Local-Only Communication</h2>
+    <p>
+      All communication from the extension occurs exclusively over your local loopback address
+      (<code>http://127.0.0.1:17420</code>). The extension does <strong>not</strong> connect to,
+      upload to, or share data with any remote analytics, tracking, or third-party servers.
+    </p>
+
+    <h2>2. Data Processed Locally (On Your Device Only)</h2>
+    <ul>
+      <li><strong>Download URLs &amp; Filenames:</strong> Forwarded locally to KyroFetch desktop when a download is intercepted or triggered by you.</li>
+      <li><strong>Session Cookies &amp; Referer Headers:</strong> Read strictly for the active download URL or scanned tab only when forwarding a user-initiated or intercepted download to your local KyroFetch client, preventing HTTP 403 authentication failures on protected downloads. Cookies are never stored remotely or transmitted outside your device.</li>
+      <li><strong>Extension Preferences:</strong> Settings such as auto-capture and floating video bar visibility are stored locally via <code>chrome.storage.local</code>.</li>
+    </ul>
+
+    <h2>3. No Telemetry, Ads, or Data Selling</h2>
+    <p>
+      KyroFetch contains zero advertising, zero third-party SDKs, and zero telemetry beacons.
+      We do not collect, sell, rent, or monetize user browsing history or personal data.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      For questions or privacy inquiries regarding KyroFetch, please open an issue on the official
+      KyroFetch release repository or contact KyroFetch Labs support.
+    </p>
+  </div>
+</body>
+</html>
